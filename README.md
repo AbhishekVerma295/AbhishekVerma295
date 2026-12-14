@@ -30,7 +30,7 @@ I'm a third-year Computer Science student who builds **AI systems you can trust*
 | 📍 **Location** | Chennai, India · open to relocation · remote-friendly |
 | 💼 **Experience** | Freelance Backend Developer, CAliber Education · AI Virtual Intern, Incodevision |
 | 📧 **Contact** | av7161512@gmail.com · [LinkedIn](https://www.linkedin.com/in/abhishek-verma-4a211330a) |
-| 📄 **Resume** | [One-page PDF](https://github.com/AbhishekVerma295/AbhishekVerma295/blob/main/Abhishek_Verma_Resume_GitHubfin.pdf), updated Dec 2026 |
+| 📄 **Resume** | [One-page PDF](https://github.com/AbhishekVerma295/AbhishekVerma295/blob/main/Abhishek_Verma_Resume.pdf), updated Dec 2026 |
 
 ### 💼 Experience
 
