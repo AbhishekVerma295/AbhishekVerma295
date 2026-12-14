@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="8.81 CGPA out of 10 · Top 29 in India · Samsung PRISM GenAI · 9.1→3.0% LLM hallucination rate · 1 Live client platform">
+<style>
+.h{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif} .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.75}100%{transform:scale(2.8);opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drift{50%{transform:translate(-40px,24px)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+.cur{animation:blink 1.05s steps(1) infinite} .drift{animation:drift 14s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#18224a"/></linearGradient>
+<radialGradient id="g1h"><stop offset="0" stop-color="#6d8bff" stop-opacity=".45"/><stop offset="1" stop-color="#6d8bff" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2h"><stop offset="0" stop-color="#22d3ee" stop-opacity=".30"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<pattern id="dth" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity="0.07"/></pattern>
+<linearGradient id="fadeh" x1="0" x2="1"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="mkh"><rect width="1280" height="150" fill="url(#fadeh)"/></mask>
+<clipPath id="cph"><rect width="1280" height="150" rx="16"/></clipPath>
+<linearGradient id="txh" x1="0" x2="1"><stop offset="0" stop-color="#8ea2ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+</defs>
+<g clip-path="url(#cph)">
+<rect width="1280" height="150" fill="url(#bgh)"/>
+<rect width="1280" height="150" fill="url(#dth)" mask="url(#mkh)"/>
+<circle class="drift" cx="1050" cy="22" r="128" fill="url(#g1h)"/>
+<circle cx="102" cy="165" r="105" fill="url(#g2h)"/>
+</g>
+<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="hc"><rect width="1280" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#hc)"><rect x="-300" y="0" width="260" height="150" fill="url(#sw)" transform="skewX(-20)"><animateTransform attributeName="transform" type="translate" values="0 0;1900 0" dur="6s" repeatCount="indefinite" additive="sum"/></rect></g>
+<g class="up" style="animation-delay:0.10s"><text class="h" x="160" y="80" font-size="48" font-weight="800" text-anchor="middle" fill="url(#txh)">8.81</text><text class="s" x="160" y="114" font-size="17" text-anchor="middle" fill="#b4bce0">CGPA out of 10</text></g>
+<g class="up" style="animation-delay:0.22s"><text class="h" x="480" y="80" font-size="48" font-weight="800" text-anchor="middle" fill="url(#txh)">Top 29</text><text class="s" x="480" y="114" font-size="17" text-anchor="middle" fill="#b4bce0">in India · Samsung PRISM GenAI</text></g>
+<line x1="320" y1="38" x2="320" y2="112" stroke="rgba(255,255,255,0.14)"/>
+<g class="up" style="animation-delay:0.34s"><text class="h" x="800" y="80" font-size="48" font-weight="800" text-anchor="middle" fill="url(#txh)">9.1→3.0%</text><text class="s" x="800" y="114" font-size="17" text-anchor="middle" fill="#b4bce0">LLM hallucination rate</text></g>
+<line x1="640" y1="38" x2="640" y2="112" stroke="rgba(255,255,255,0.14)"/>
+<g class="up" style="animation-delay:0.46s"><text class="h" x="1120" y="80" font-size="48" font-weight="800" text-anchor="middle" fill="url(#txh)">1</text><text class="s" x="1120" y="114" font-size="17" text-anchor="middle" fill="#b4bce0">Live client platform</text></g>
+<line x1="960" y1="38" x2="960" y2="112" stroke="rgba(255,255,255,0.14)"/>
+</svg>
